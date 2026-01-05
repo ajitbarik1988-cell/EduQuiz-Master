@@ -1,0 +1,8 @@
+{
+  "name": "EduQuiz Master",
+  "description": "An interactive educational application that transforms textbook content into customized quizzes using AI/OCR technology, featuring gamified learning and deep analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
